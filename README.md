@@ -26,26 +26,13 @@ Rudra listens for a custom wake phrase, responds verbally, and can perform usefu
 
 ## Screenshots
 
+1. Rudra Startup
 
 
-Screenshots of Rudra in action will be added here.
+2. Wake-Word Detection
 
 
-
-Suggested screenshots:
-
-
-
-| Screenshot | Description |
-
-|---|---|
-
-| `docs/images/rudra-startup.png` | Rudra starting up |
-
-| `docs/images/rudra-wake-word.png` | Wake-word detection |
-
-| `docs/images/rudra-notepad.png` | Voice typing in Notepad |
-
+3. Voice Typing in Notepad
 
 
 ## Requirements
