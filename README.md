@@ -23,16 +23,46 @@ Rudra listens for a custom wake phrase, responds verbally, and can perform usefu
 - **Standby mode:** Return to listening for the wake phrase after completing a command.
 
 
-
 ## Screenshots
 
-1. Rudra Startup
+### 1. Rudra Startup
+
+![Rudra Startup](docs/images/rudra-startup.png)
+
+### 2. Wake-Word Detection
+
+![Wake-Word Detection](docs/images/rudra-wake-word.png)
+
+### 3. Voice Typing in Notepad
+
+![Voice Typing in Notepad](docs/images/rudra-notepad.png)
+
+## Requirements
+
+- Windows 10 or Windows 11
+- Python 3.12
+- Ollama
+- A working microphone and speakers
+- Internet connection for initial software and model downloads
+
+## Installation
 
 
-2. Wake-Word Detection
 
 
-3. Voice Typing in Notepad
+=======
+### 1. Rudra Startup
+
+![Rudra Startup](docs/images/rudra-startup.png)
+
+### 2. Wake-Word Detection
+
+![Wake-Word Detection](docs/images/rudra-wake-word.png)
+
+### 3. Voice Typing in Notepad
+
+![Voice Typing in Notepad](docs/images/rudra-notepad.png)
+
 
 
 ## Requirements
@@ -55,6 +85,7 @@ Rudra listens for a custom wake phrase, responds verbally, and can perform usefu
 
 
 
+>>>>>>> d959bc0 (Add Rudra screenshots to README)
 ### 1. Clone the repository
 
 
