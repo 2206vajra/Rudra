@@ -1,8 +1,8 @@
-\# Rudra — Personal AI Voice Assistant
+# Rudra — Personal AI Voice Assistant
 
 
 
-\*\*Rudra\*\* is a personal, voice-activated AI assistant built with Python, Ollama and OpenWakeWord. It runs locally on Windows and allows users to interact with their computer using natural voice commands.
+**Rudra** is a personal, voice-activated AI assistant built with Python, Ollama and OpenWakeWord. It runs locally on Windows and allows users to interact with their computer using natural voice commands.
 
 
 
@@ -10,29 +10,21 @@ Rudra listens for a custom wake phrase, responds verbally, and can perform usefu
 
 
 
-\## Features
+## Features
+
+
+- **Custom wake-word detection:** Activate Rudra by saying "Hello Rudra" or "Morning Rudra".
+- **Voice interaction:** Listen to spoken commands and respond using text-to-speech.
+- **Local AI:** Uses Ollama with the Llama 3.2 1B model to answer questions.
+- **Application launching:** Open Notepad, Calculator and Google Chrome.
+- **Browser shortcuts:** Open Google and YouTube.
+- **Voice typing:** Dictate text directly into Notepad.
+- **Date and time:** Ask Rudra for the current date or time.
+- **Standby mode:** Return to listening for the wake phrase after completing a command.
 
 
 
-\- \*\*Custom wake-word detection:\*\* Activate Rudra by saying "Hello Rudra" or "Morning Rudra".
-
-\- \*\*Voice interaction:\*\* Listen to spoken commands and respond using text-to-speech.
-
-\- \*\*Local AI:\*\* Uses Ollama with the Llama 3.2 1B model to answer questions.
-
-\- \*\*Application launching:\*\* Open Notepad, Calculator and Google Chrome.
-
-\- \*\*Browser shortcuts:\*\* Open Google and YouTube.
-
-\- \*\*Voice typing:\*\* Dictate text directly into Notepad.
-
-\- \*\*Date and time:\*\* Ask Rudra for the current date or time.
-
-\- \*\*Standby mode:\*\* Return to listening for the wake phrase after completing a command.
-
-
-
-\## Screenshots
+## Screenshots
 
 
 
@@ -56,27 +48,27 @@ Suggested screenshots:
 
 
 
-\## Requirements
+## Requirements
 
 
 
-\- Windows 10 or Windows 11
+- Windows 10 or Windows 11
 
-\- Python 3.12
+- Python 3.12
 
-\- Ollama
+- Ollama
 
-\- A working microphone and speakers
+- A working microphone and speakers
 
-\- Internet connection for initial software and model downloads
-
-
-
-\## Installation
+- Internet connection for initial software and model downloads
 
 
 
-\### 1. Clone the repository
+## Installation
+
+
+
+### 1. Clone the repository
 
 
 
@@ -90,7 +82,7 @@ cd Rudra
 
 
 
-\### 2. Create a Python virtual environment
+### 2. Create a Python virtual environment
 
 
 
@@ -108,13 +100,13 @@ Activate it:
 
 ```bash
 
-.venv\\Scripts\\activate
+.venv\Scripts\activate
 
 ```
 
 
 
-\### 3. Install Python dependencies
+### 3. Install Python dependencies
 
 
 
@@ -128,7 +120,7 @@ pip install numpy sounddevice SpeechRecognition pyttsx3 pyautogui openwakeword
 
 
 
-\### 4. Install Ollama
+### 4. Install Ollama
 
 
 
@@ -156,7 +148,7 @@ Make sure Ollama is running before starting Rudra.
 
 
 
-\### 5. Start Rudra
+### 5. Start Rudra
 
 
 
@@ -164,7 +156,7 @@ The custom wake-word model is included in the repository as:
 
 
 
-`rudra\_wake\_word.onnx`
+`rudra_wake_word.onnx`
 
 
 
@@ -174,7 +166,7 @@ Start the assistant:
 
 ```bash
 
-python voice\_assistant.py
+python voice_assistant.py
 
 ```
 
@@ -184,11 +176,11 @@ Rudra will announce that it is ready and begin listening for its wake phrase.
 
 
 
-\## Example Voice Commands
+## Example Voice Commands
 
 
 
-First say \*\*Hello Rudra\*\* or \*\*Morning Rudra\*\*.
+First say **Hello Rudra** or **Morning Rudra**.
 
 
 
@@ -222,57 +214,48 @@ Then try these commands:
 
 
 
-\## Project Structure
+## Project Structure
 
 
 
 ```text
 
 Rudra/
-
 │
-
-├── voice\_assistant.py
-
+├── voice_assistant.py
 ├── Rudra.py
-
-├── mic\_test.py
-
-├── wake\_test.py
-
-├── rudra\_wake\_word.onnx
-
+├── mic_test.py
+├── wake_test.py
+├── rudra_wake_word.onnx
 ├── .gitignore
-
 └── README.md
-
 ```
 
 
 
-\## Technology Stack
+## Technology Stack
 
 
 
-\- Python — application logic
+- Python — application logic
 
-\- Ollama — local AI inference
+- Ollama — local AI inference
 
-\- Llama 3.2 1B — language model
+- Llama 3.2 1B — language model
 
-\- OpenWakeWord — wake-word detection
+- OpenWakeWord — wake-word detection
 
-\- SoundDevice — microphone audio input
+- SoundDevice — microphone audio input
 
-\- SpeechRecognition — speech recognition
+- SpeechRecognition — speech recognition
 
-\- pyttsx3 — text-to-speech
+- pyttsx3 — text-to-speech
 
-\- PyAutoGUI — keyboard and desktop automation
+- PyAutoGUI — keyboard and desktop automation
 
 
 
-\## Current Development
+## Current Development
 
 
 
@@ -284,21 +267,21 @@ Future improvements may include:
 
 
 
-\- Improved speech recognition
+- Improved speech recognition
 
-\- More natural voice interaction
+- More natural voice interaction
 
-\- Better computer automation
+- Better computer automation
 
-\- Persistent conversational memory
+- Persistent conversational memory
 
-\- Additional wake-word improvements
+- Additional wake-word improvements
 
-\- More desktop productivity features
+- More desktop productivity features
 
 
 
-\## Contributing
+## Contributing
 
 
 
@@ -310,7 +293,7 @@ Please open an issue or submit a pull request through GitHub.
 
 
 
-\## Repository
+## Repository
 
 
 
@@ -318,9 +301,9 @@ https://github.com/2206vajra/Rudra
 
 
 
-\---
+---
 
 
 
-\*\*Built with Python and a passion for personal AI assistants.\*\*
+**Built with Python and a passion for personal AI assistants.**
 
